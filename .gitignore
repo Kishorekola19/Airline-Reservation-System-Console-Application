@@ -1,0 +1,12 @@
+## Visual Studio / .NET GitIgnore
+[Bb]in/
+[Oo]bj/
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.suo
+*.cache
+*.dtbcache
+*.opentdf
